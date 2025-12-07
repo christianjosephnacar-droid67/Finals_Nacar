@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Island Hopping Adventures </title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      background: linear-gradient(
+        135deg,
+        #6385f3, 
+        #1e2be6, 
+        #a1c4fd,
+        #c2e9fb,
+      );
+      background-size: 400% 400%;
+      animation: gradientShift 15s ease infinite;
+      color: #333;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(255, 255, 255, 0.85);
+      border-bottom: 4px solid #ff6f61;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 3em;
+      color: #ff6f61;
+    }
+
+    .header p {
+      font-size: 1.2em;
+      color: #2a2a72;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
+      max-width: 320px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #ffffff;
+      background: rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Island Hopping Adventures</h1>
+    <p>Discover paradise — beaches, sunsets & crystal waters </p>
+  </div>
+
+  <div class="gallery">
+    <img src="dagat.jpg" alt="Island 1">
+    <img src="sunset.jpg" alt="Island 2">
+    <img src="island.jpg" alt="Island 3">
+  </div>
+
+  <footer>
+    &copy; 2025 Love's Beach and Dive Resort . All rights reserved.
+  </footer>
+
+</body>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sea-Vibe Image Gallery</title>
+  <style>
+    :root {
+      
+      --sea-deep: #006080;
+      --sea-mid:  #00aebe;
+      --sea-light: #a7e3e0;
+      --sand: #f7f4ef;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--sea-light); 
+      color: var(--sea-deep);
+      font-family: sans-serif;
+    }
+    .gallery-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .image-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+    .image-row img {
+      max-width: 250px;
+      width: 100%;
+      height: auto;
+      border: 5px solid var(--sea-mid);
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      background-color: var(--sand);
+    }
+    h1 {
+      color: var(--sea-deep);
+      margin-bottom: 30px;
+    }
+  
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      background: linear-gradient(135deg, var(--sea-mid), var(--sea-deep));
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="gallery-container">
+    <h1>Underwater Pictures </h1>
+    <div class="image-row">
+      <img src="stone.jpg" alt="Sea Image 1">
+      <img src="mandarin.jpg" alt="Sea Image 2">
+      <img src="eel.jpg" alt="Sea Image 3">
+    </div>
+  </div>
+
+  <footer>
+    <p>Love's Beach and Dive Resort </p>
+  </footer>
+
+</body>
+</html>
